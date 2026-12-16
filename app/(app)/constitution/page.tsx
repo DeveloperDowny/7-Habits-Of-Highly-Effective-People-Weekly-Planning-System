@@ -1,3 +1,5 @@
+import DriftFilter from "@/components/DriftFilter";
+
 const VALUES: [string, string][] = [
   ["Shipping", "Perfecting"],
   ["Speed", "Elegance"],
@@ -55,6 +57,11 @@ export default function ConstitutionPage() {
         <p className="muted">
           The biggest threat isn&apos;t laziness. It&apos;s mistaking activity for progress.
         </p>
+      </details>
+
+      <details className="card" open>
+        <summary><h2>Do Not Drift: the 7-question filter</h2></summary>
+        <DriftFilter />
       </details>
 
       <details className="card">
