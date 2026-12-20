@@ -1,4 +1,14 @@
-import DriftFilter from "@/components/DriftFilter";
+import Checklist from "@/components/Checklist";
+
+const DRIFT_QUESTIONS = [
+  "Will this help me ship?",
+  "Will this help me get users?",
+  "Will this give me information about demand?",
+  "Will this increase the chance of revenue?",
+  "Will this make future projects faster?",
+  "Is this necessary right now?",
+  "What am I giving up by doing this?",
+];
 
 const VALUES: [string, string][] = [
   ["Shipping", "Perfecting"],
@@ -61,7 +71,13 @@ export default function ConstitutionPage() {
 
       <details className="card" open>
         <summary><h2>Do Not Drift: the 7-question filter</h2></summary>
-        <DriftFilter />
+        <Checklist
+          id="drift"
+          intro="Before spending substantial time on anything, ask:"
+          questions={DRIFT_QUESTIONS}
+          warning="If you can't answer one of these convincingly, reconsider the work."
+          success="Every question has a convincing answer. Go ahead."
+        />
       </details>
 
       <details className="card">
